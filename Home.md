@@ -2,9 +2,12 @@ Welcome to the Multi-view-Visual-Object-Pose-Estimation-Using-SLAM-Approach wiki
 
 # Ground truth generation 
 Instructions are given below. Please watch the video below to know how this process looks like before doing anything.
-[Ideal example video](https://youtu.be/L6mZwxs3DQU)
-[Instructions general](https://www.dropbox.com/s/cuepwwgwh9im66a/Instructionstodothegroundtruthing.pdf?dl=0)
-[General video for help](https://youtu.be/ZS6g97NT0rQ)
+
+*[Ideal example video](https://youtu.be/L6mZwxs3DQU)
+
+*[Instructions general](https://www.dropbox.com/s/cuepwwgwh9im66a/Instructionstodothegroundtruthing.pdf?dl=0)
+
+*[General video for help](https://youtu.be/ZS6g97NT0rQ)
 
 ## Step 1:
 *Download blender
