@@ -39,6 +39,6 @@ Instructions are given below. Please watch the video below to know how this proc
 * Press "Ctrl+Alt+q" to get a 4 window view to position easily (Optional)
 
 ## Step 5:
-* To write the object poses from the blender into a file (scale=1 in this case)
+* To write the object poses from the blender into a file (scale=1 in this case). `write_scene_state.py` is provided in the blender_ws folder. Use the below command in the command window. 
 
 `blender file.blend -b -P ./write_scene_state.py -- scene_#_#_obj_pose.txt <scale>`
