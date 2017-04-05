@@ -37,3 +37,8 @@ Instructions are given below. Please watch the video below to know how this proc
 *Press "r" to start rotating the object.
 
 *Press "Ctrl+Alt+q" to get a 4 window view to position easily (Optional)
+
+## Step 5:
+* To write the object poses from the blender into a file (scale=1 in this case)
+
+`blender file.blend -b -P ./write_scene_state.py -- scene_#_#_obj_pose.txt <scale>`
