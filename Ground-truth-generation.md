@@ -1,4 +1,3 @@
-# Ground truth generation 
 Instructions are given below. Please watch the video below to know how this process looks like before doing anything.
 
 * [Ideal example video](https://youtu.be/L6mZwxs3DQU)
