@@ -14,8 +14,13 @@ Welcome to the Multi-view-Visual-Object-Pose-Estimation-Using-SLAM-Approach wiki
 * `scene_#.png` (the rgb image) of the scene
 * `scene_#.pcd` (the point cloud with respect to the camera).
 * `scene_#_odom.pcd` (the point cloud with respect to the odom frame).
-* `transformation_odom_to_cam.txt` (the transformation of camera with respect to odom frame)
+* `scene_#_cam_tf.txt` (the transformation of camera with respect to odom frame)
 
 ### Step 3: Do the ground truthing for the dataset you are using to model the object
 
+* Use the instructions [here](https://github.com/VerseChow/Multi-view-Visual-Object-Pose-Estimation-Using-SLAM-Approach/wiki/Ground-truth-generation) to do the ground truthing of the model object.
+* If `DATASET_ROOT_PATH` is the folder with above mentioned files, then `DATASET_ROOT_PATH/poses/` is where the corresponding `scene_#_obj_poses.txt` file is expected.
+
 ### Step 4: Run the below code to get the hash table of 3D features built out of 2D visual features
+
+* `hash_table = objectModelling(folder_path, hash_table_name)` 
