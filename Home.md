@@ -23,4 +23,11 @@ Welcome to the Multi-view-Visual-Object-Pose-Estimation-Using-SLAM-Approach wiki
 
 ### Step 4: Run the below code to get the hash table of 3D features built out of 2D visual features
 
-* `hash_table = objectModelling(folder_path, hash_table_name)` 
+* `hash_table = objectModelling(folder_path, hash_table_name)`
+
+### Step 5: To run the pipeline, you need to do following steps
+* include vlfeat-0.9.20 into /matlab/ekf/
+* include dataset into /matlab/ekf/
+
+1. run readData.m
+2. run runsim.m in /matlab/ekf/ 
