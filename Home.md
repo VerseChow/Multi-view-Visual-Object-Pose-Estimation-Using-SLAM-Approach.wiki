@@ -31,3 +31,8 @@ Welcome to the Multi-view-Visual-Object-Pose-Estimation-Using-SLAM-Approach wiki
 
 1. run readData.m
 2. run runsim.m in /matlab/ekf/ 
+
+### To run icp:
+* Go to /matlab_ws/icp
+* Run demo_standard.m to see the standard ICP algorithm.
+* Change parameters based on comments to test different ICPs
